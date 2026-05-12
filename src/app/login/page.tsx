@@ -179,13 +179,7 @@ export default function LoginPage() {
                                     <Label htmlFor="password" className="text-sm font-medium">
                                         Password
                                     </Label>
-                                    <button
-                                        type="button"
-                                        onClick={handleForgotPassword}
-                                        className="text-sm text-primary hover:underline font-medium"
-                                    >
-                                        Forgot Password?
-                                    </button>
+
                                 </div>
                                 <div className="relative">
                                     <Input
